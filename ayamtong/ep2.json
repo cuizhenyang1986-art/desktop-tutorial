@@ -1,0 +1,102 @@
+{
+ "hook": [
+  "NENEK TIDUR",
+  "PAKAI KASUT?!"
+ ],
+ "scenes": [
+  {
+   "shot": "mother",
+   "voice": "mother",
+   "text": "Abang! Kenapa Nenek tidur pakai kasut?",
+   "shout": true
+  },
+  {
+   "shot": "two_father",
+   "voice": "father",
+   "text": "Err... dia kata nak bangun awal, nak beratur."
+  },
+  {
+   "shot": "son_zoom",
+   "voice": "son",
+   "text": "Beratur? Kat mana?"
+  },
+  {
+   "shot": "gma_leap",
+   "voice": "gma",
+   "text": "Depan kedai Ayam Tong!",
+   "shout": true
+  },
+  {
+   "shot": "mother_zoom",
+   "voice": "mother",
+   "text": "Nenek! Kedai tu belum buka lagi!"
+  },
+  {
+   "shot": "father_zoom",
+   "voice": "father",
+   "text": "Lagi tujuh hari, mak!",
+   "sub": "Lagi 7 hari, mak!"
+  },
+  {
+   "shot": "gma_zoom",
+   "voice": "gma",
+   "text": "Tak apa! Nenek nak jadi orang pertama!",
+   "fx": "lines"
+  },
+  {
+   "shot": "mother_zoom",
+   "voice": "mother",
+   "text": "Habis tu, bantal ni untuk apa?"
+  },
+  {
+   "shot": "gma",
+   "voice": "gma",
+   "text": "Nenek tidur depan kedai! Siapa cepat, dia dapat!"
+  },
+  {
+   "shot": "worker"
+  },
+  {
+   "shot": "employee",
+   "voice": "employee",
+   "text": "Jumpa kami hari Rabu, tiga puluh Disember, sebelas setengah pagi!",
+   "sub": "Rabu, 30 Disember,\n11.30 pagi!"
+  },
+  {
+   "shot": "son",
+   "voice": "son",
+   "text": "Kalau macam tu, saya nombor dua!"
+  },
+  {
+   "shot": "run",
+   "voice": "mother",
+   "text": "Nenek, tunggu! Kami ikut!"
+  }
+ ],
+ "card": [
+  [
+   "bar",
+   "BUKA RABU, 30 DISEMBER"
+  ],
+  [
+   "white",
+   "Jam 11.30 pagi"
+  ],
+  [
+   "gold",
+   "Seekor RM59.90 | Separuh RM35.90"
+  ],
+  [
+   "red",
+   "SUP AYAM ASLI PERCUMA"
+  ],
+  [
+   "white",
+   "TB655, Jalan James Power, Tawau"
+  ],
+  [
+   "gold",
+   "WhatsApp 010-364 9388"
+  ]
+ ]
+}
