@@ -1,0 +1,102 @@
+{
+ "title": "Semua orang sakit hari ini?!",
+ "hook": [
+  "SEMUA SAKIT",
+  "HARI INI?!"
+ ],
+ "scenes": [
+  {
+   "shot": "father",
+   "voice": "father",
+   "text": "Helo bos... saya demam hari ni."
+  },
+  {
+   "shot": "son_zoom",
+   "voice": "son",
+   "text": "Saya pun sakit perut, mak."
+  },
+  {
+   "shot": "mother",
+   "voice": "mother",
+   "text": "Pelik! Semua sakit hari ini?",
+   "shout": true
+  },
+  {
+   "shot": "gma",
+   "voice": "gma",
+   "text": "Nenek pun sakit. Sakit nak makan!"
+  },
+  {
+   "shot": "mother_zoom",
+   "voice": "mother",
+   "text": "Cakap betul-betul! Ada apa hari ni?"
+  },
+  {
+   "shot": "two_son",
+   "voice": "son",
+   "text": "Hari ni Ayam Tong buka, mak."
+  },
+  {
+   "shot": "employee",
+   "voice": "employee",
+   "text": "Hari ini kami dibuka! Sup ayam asli percuma!",
+   "sub": "Hari ini kami dibuka!\nSup Ayam Asli PERCUMA!"
+  },
+  {
+   "shot": "worker"
+  },
+  {
+   "shot": "mother",
+   "voice": "mother",
+   "text": "Habis, kenapa tak ajak saya?"
+  },
+  {
+   "shot": "two_father",
+   "voice": "father",
+   "text": "Err... kami takut awak marah kalau ponteng kerja."
+  },
+  {
+   "shot": "gma_zoom",
+   "voice": "gma",
+   "text": "Cepat! Perut Nenek dah berbunyi!",
+   "fx": "lines"
+  },
+  {
+   "shot": "father_zoom",
+   "voice": "father",
+   "text": "Alamak! Bos pun dah beratur kat sana!"
+  },
+  {
+   "shot": "run",
+   "voice": "mother",
+   "text": "Jom! Nanti bos habiskan ayam!"
+  }
+ ],
+ "card": [
+  [
+   "bar",
+   "BUKA HARI INI!"
+  ],
+  [
+   "white",
+   "11.30 pagi-1.30 ptg | 4.00-7.30 ptg"
+  ],
+  [
+   "gold",
+   "Seekor RM59.90 | Separuh RM35.90"
+  ],
+  [
+   "red",
+   "SUP AYAM ASLI PERCUMA"
+  ],
+  [
+   "white",
+   "TB655, Jalan James Power, Tawau"
+  ],
+  [
+   "gold",
+   "WhatsApp 010-364 9388"
+  ]
+ ],
+ "caption": "Ayah demam, abang sakit perut, Nenek pun \"sakit\"... semua serentak HARI INI 🤒 Mak dah syak sesuatu 😂\n\n🎉 AYAM TONG DIBUKA HARI INI! Rabu, 30 Disember\n⏰ 11.30 pagi–1.30 ptg · 4.00–7.30 ptg\n✅ Seekor RM59.90 · Separuh RM35.90\n🍲 Sup Ayam Asli PERCUMA sempena pembukaan\n📍 TB655, Jalan James Power, 91000 Tawau\n📞 WhatsApp: 010-364 9388\n\nSiapa yang \"demam\" hari ni? Tag dia 👇\n\n(Animasi dibuat dengan bantuan AI)\n\n#AyamTong #Tawau #MakanTawau #TawauFood #SabahFood"
+}

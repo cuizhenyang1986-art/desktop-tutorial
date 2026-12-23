@@ -1,0 +1,108 @@
+{
+ "title": "Rumah kita berhantu?!",
+ "hook": [
+  "RUMAH KITA",
+  "BERHANTU?!"
+ ],
+ "scenes": [
+  {
+   "shot": "son_zoom",
+   "voice": "son",
+   "text": "Ayah... malam tadi dengar bunyi tak?"
+  },
+  {
+   "shot": "two_father",
+   "voice": "father",
+   "text": "Dengar. Tong! Tong! Tong!"
+  },
+  {
+   "shot": "father_zoom",
+   "voice": "father",
+   "text": "Rumah kita ada hantu!",
+   "shout": true
+  },
+  {
+   "shot": "mother",
+   "voice": "mother",
+   "text": "Mengarut! Mana ada hantu dalam rumah ni!"
+  },
+  {
+   "shot": "two_son",
+   "voice": "son",
+   "text": "Tapi bunyi tu datang dari dapur, mak."
+  },
+  {
+   "shot": "mother_zoom",
+   "voice": "mother",
+   "text": "Siapa kat dapur tengah malam?"
+  },
+  {
+   "shot": "gma_leap",
+   "voice": "gma",
+   "text": "Nenek lah!",
+   "shout": true
+  },
+  {
+   "shot": "father",
+   "voice": "father",
+   "text": "Mak buat apa dengan tong tu malam-malam buta?"
+  },
+  {
+   "shot": "gma",
+   "voice": "gma",
+   "text": "Nenek berlatih panggang ayam!"
+  },
+  {
+   "shot": "worker"
+  },
+  {
+   "shot": "employee",
+   "voice": "employee",
+   "text": "Tak payah susah! Kami buka Rabu, tiga puluh Disember!",
+   "sub": "Tak payah susah! Kami buka\nRabu, 30 Disember!"
+  },
+  {
+   "shot": "mother_zoom",
+   "voice": "mother",
+   "text": "Dua hari je lagi. Sabar, Nek!",
+   "sub": "2 hari je lagi. Sabar, Nek!"
+  },
+  {
+   "shot": "son",
+   "voice": "son",
+   "text": "Nek, ayam dalam tong tu mana?"
+  },
+  {
+   "shot": "gma_zoom",
+   "voice": "gma",
+   "text": "Belum beli. Nenek ketuk je dulu, bagi semangat!"
+  }
+ ],
+ "card": [
+  [
+   "bar",
+   "BUKA RABU, 30 DISEMBER"
+  ],
+  [
+   "white",
+   "Jam 11.30 pagi"
+  ],
+  [
+   "gold",
+   "Seekor RM59.90 | Separuh RM35.90"
+  ],
+  [
+   "red",
+   "SUP AYAM ASLI PERCUMA"
+  ],
+  [
+   "white",
+   "TB655, Jalan James Power, Tawau"
+  ],
+  [
+   "gold",
+   "WhatsApp 010-364 9388"
+  ]
+ ],
+ "caption": "Tengah malam, dapur berbunyi \"tong... tong... tong\" 👻 Berani tengok siapa dia? 😂\n\n🔥 AYAM TONG buka Rabu, 30 Disember, jam 11.30 pagi!\n✅ Seekor RM59.90 · Separuh RM35.90\n🍲 Sup Ayam Asli PERCUMA sempena pembukaan\n📍 TB655, Jalan James Power, 91000 Tawau\n📞 WhatsApp: 010-364 9388\n\nSiapa paling penakut dalam family korang? Tag dia 👇\n\n(Animasi dibuat dengan bantuan AI)\n\n#AyamTong #Tawau #MakanTawau #TawauFood #SabahFood"
+}

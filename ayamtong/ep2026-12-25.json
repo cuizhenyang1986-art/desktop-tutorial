@@ -1,0 +1,108 @@
+{
+ "title": "Siapa curi duit tabung?!",
+ "hook": [
+  "SIAPA CURI",
+  "DUIT TABUNG?!"
+ ],
+ "scenes": [
+  {
+   "shot": "two_son",
+   "voice": "son",
+   "text": "Mak... tabung kita dah kosong."
+  },
+  {
+   "shot": "mother",
+   "voice": "mother",
+   "text": "Siapa curi duit tabung?",
+   "shout": true
+  },
+  {
+   "shot": "father_zoom",
+   "voice": "father",
+   "text": "Bukan saya! Nak beli kopi pun saya minta izin."
+  },
+  {
+   "shot": "son",
+   "voice": "son",
+   "text": "Saya jumpa sekeping nota."
+  },
+  {
+   "shot": "mother_zoom",
+   "voice": "mother",
+   "text": "Baca cepat!"
+  },
+  {
+   "shot": "son_zoom",
+   "voice": "son",
+   "text": "Lima puluh sembilan ringgit, sembilan puluh sen.",
+   "sub": "RM59.90"
+  },
+  {
+   "shot": "father",
+   "voice": "father",
+   "text": "Eh, itu harga seekor Ayam Tong!"
+  },
+  {
+   "shot": "worker"
+  },
+  {
+   "shot": "mother_zoom",
+   "voice": "mother",
+   "text": "Nenek! Mana duit tu?"
+  },
+  {
+   "shot": "gma_zoom",
+   "voice": "gma",
+   "text": "Nenek tak curi. Nenek simpan untuk ayam!"
+  },
+  {
+   "shot": "employee",
+   "voice": "employee",
+   "text": "Simpan elok-elok! Kami buka Rabu, tiga puluh Disember!",
+   "sub": "Simpan elok-elok! Kami buka\nRabu, 30 Disember!"
+  },
+  {
+   "shot": "two_father",
+   "voice": "father",
+   "text": "Mak, lagi lima hari baru buka.",
+   "sub": "Mak, lagi 5 hari baru buka."
+  },
+  {
+   "shot": "gma",
+   "voice": "gma",
+   "text": "Tak apa. Duit tu tidur bawah bantal dulu!"
+  },
+  {
+   "shot": "mother",
+   "voice": "mother",
+   "text": "Patutlah bantal Nenek berbunyi!"
+  }
+ ],
+ "card": [
+  [
+   "bar",
+   "BUKA RABU, 30 DISEMBER"
+  ],
+  [
+   "white",
+   "Jam 11.30 pagi"
+  ],
+  [
+   "gold",
+   "Seekor RM59.90 | Separuh RM35.90"
+  ],
+  [
+   "red",
+   "SUP AYAM ASLI PERCUMA"
+  ],
+  [
+   "white",
+   "TB655, Jalan James Power, Tawau"
+  ],
+  [
+   "gold",
+   "WhatsApp 010-364 9388"
+  ]
+ ],
+ "caption": "Tabung kosong, tinggal sekeping nota: RM59.90 🕵️ Siapa pencurinya? Tengok sampai habis 😂\n\n🔥 AYAM TONG buka Rabu, 30 Disember, jam 11.30 pagi!\n✅ Seekor RM59.90 · Separuh RM35.90\n🍲 Sup Ayam Asli PERCUMA sempena pembukaan\n📍 TB655, Jalan James Power, 91000 Tawau\n📞 WhatsApp: 010-364 9388\n\nAgak-agak siapa \"pencuri\" dalam rumah korang? Tag dia 👇\n\n(Animasi dibuat dengan bantuan AI)\n\n#AyamTong #Tawau #MakanTawau #TawauFood #SabahFood"
+}

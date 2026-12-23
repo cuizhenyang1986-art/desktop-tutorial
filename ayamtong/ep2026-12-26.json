@@ -1,0 +1,103 @@
+{
+ "title": "Nenek lari rumah?!",
+ "hook": [
+  "NENEK LARI",
+  "RUMAH?!"
+ ],
+ "scenes": [
+  {
+   "shot": "run",
+   "voice": "son",
+   "text": "Mak! Nenek lari bawa beg!"
+  },
+  {
+   "shot": "mother_zoom",
+   "voice": "mother",
+   "text": "Apa? Nenek lari rumah?",
+   "shout": true
+  },
+  {
+   "shot": "two_father",
+   "voice": "father",
+   "text": "Ini mesti sebab awak marah dia semalam."
+  },
+  {
+   "shot": "mother",
+   "voice": "mother",
+   "text": "Mana ada marah! Saya cuma suruh dia basuh pinggan!"
+  },
+  {
+   "shot": "gma_zoom",
+   "voice": "gma",
+   "text": "Siapa lari? Nenek tertinggal sudu!"
+  },
+  {
+   "shot": "son_zoom",
+   "voice": "son",
+   "text": "Dalam beg tu ada apa, Nek?"
+  },
+  {
+   "shot": "gma",
+   "voice": "gma",
+   "text": "Pinggan, garfu, dan mangkuk besar untuk sup."
+  },
+  {
+   "shot": "father_zoom",
+   "voice": "father",
+   "text": "Mak nak pindah ke nak berkelah?"
+  },
+  {
+   "shot": "gma_leap",
+   "voice": "gma",
+   "text": "Nak makan Ayam Tong!",
+   "shout": true
+  },
+  {
+   "shot": "worker"
+  },
+  {
+   "shot": "employee",
+   "voice": "employee",
+   "text": "Kami buka Rabu, tiga puluh Disember. Sup ayam asli percuma!",
+   "sub": "Buka Rabu, 30 Disember.\nSup Ayam Asli PERCUMA!"
+  },
+  {
+   "shot": "two_son",
+   "voice": "son",
+   "text": "Nek, lagi empat hari baru buka.",
+   "sub": "Nek, lagi 4 hari baru buka."
+  },
+  {
+   "shot": "gma_zoom",
+   "voice": "gma",
+   "text": "Oh... patutlah jalan kosong!"
+  }
+ ],
+ "card": [
+  [
+   "bar",
+   "BUKA RABU, 30 DISEMBER"
+  ],
+  [
+   "white",
+   "Jam 11.30 pagi"
+  ],
+  [
+   "gold",
+   "Seekor RM59.90 | Separuh RM35.90"
+  ],
+  [
+   "red",
+   "SUP AYAM ASLI PERCUMA"
+  ],
+  [
+   "white",
+   "TB655, Jalan James Power, Tawau"
+  ],
+  [
+   "gold",
+   "WhatsApp 010-364 9388"
+  ]
+ ],
+ "caption": "Nenek keluar rumah bawa beg! 😨 Satu keluarga panik... tapi tengok apa dalam beg tu 😂\n\n🔥 AYAM TONG buka Rabu, 30 Disember, jam 11.30 pagi!\n✅ Seekor RM59.90 · Separuh RM35.90\n🍲 Sup Ayam Asli PERCUMA sempena pembukaan\n📍 TB655, Jalan James Power, 91000 Tawau\n📞 WhatsApp: 010-364 9388\n\nKalau korang, apa barang wajib bawa pergi makan? Komen 👇\n\n(Animasi dibuat dengan bantuan AI)\n\n#AyamTong #Tawau #MakanTawau #TawauFood #SabahFood"
+}

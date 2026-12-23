@@ -1,0 +1,106 @@
+{
+ "title": "Jam semua rosak?!",
+ "hook": [
+  "KENAPA SEMUA",
+  "JAM ROSAK?!"
+ ],
+ "scenes": [
+  {
+   "shot": "two_father",
+   "voice": "father",
+   "text": "Sayang, saya sampai pejabat pukul tiga pagi!",
+   "sub": "Sayang, saya sampai pejabat\npukul 3 pagi!"
+  },
+  {
+   "shot": "mother_zoom",
+   "voice": "mother",
+   "text": "Tapi jam kita kata pukul lapan!",
+   "sub": "Tapi jam kita kata pukul 8!"
+  },
+  {
+   "shot": "son",
+   "voice": "son",
+   "text": "Jam saya kata sebelas setengah.",
+   "sub": "Jam saya kata 11.30."
+  },
+  {
+   "shot": "mother",
+   "voice": "mother",
+   "text": "Siapa pusing semua jam ni?",
+   "shout": true
+  },
+  {
+   "shot": "gma_zoom",
+   "voice": "gma",
+   "text": "Nenek lah. Nenek nak esok cepat sampai!"
+  },
+  {
+   "shot": "son_zoom",
+   "voice": "son",
+   "text": "Kenapa, Nek? Esok ada apa?"
+  },
+  {
+   "shot": "employee",
+   "voice": "employee",
+   "text": "Esok Ayam Tong dibuka! Sebelas setengah pagi!",
+   "sub": "Esok Ayam Tong dibuka!\n11.30 pagi!"
+  },
+  {
+   "shot": "worker"
+  },
+  {
+   "shot": "father",
+   "voice": "father",
+   "text": "Oh, patutlah jam tu sebelas setengah!",
+   "sub": "Oh, patutlah jam tu 11.30!"
+  },
+  {
+   "shot": "mother_zoom",
+   "voice": "mother",
+   "text": "Pusing jam pun, hari ni tetap Selasa, Nek!"
+  },
+  {
+   "shot": "gma",
+   "voice": "gma",
+   "text": "Kalau macam tu, Nenek koyak kalendar pula!"
+  },
+  {
+   "shot": "father_zoom",
+   "voice": "father",
+   "text": "Mak, jangan! Itu kalendar pejabat saya!",
+   "shout": true
+  },
+  {
+   "shot": "run",
+   "voice": "son",
+   "text": "Mak! Nenek lari bawa kalendar!"
+  }
+ ],
+ "card": [
+  [
+   "bar",
+   "BUKA ESOK, 30 DISEMBER"
+  ],
+  [
+   "white",
+   "Jam 11.30 pagi"
+  ],
+  [
+   "gold",
+   "Seekor RM59.90 | Separuh RM35.90"
+  ],
+  [
+   "red",
+   "SUP AYAM ASLI PERCUMA"
+  ],
+  [
+   "white",
+   "TB655, Jalan James Power, Tawau"
+  ],
+  [
+   "gold",
+   "WhatsApp 010-364 9388"
+  ]
+ ],
+ "caption": "Ayah sampai pejabat pukul 3 pagi! ⏰ Siapa yang pusing semua jam dalam rumah ni?! 😂\n\n🔥 ESOK! AYAM TONG buka Rabu, 30 Disember, jam 11.30 pagi!\n✅ Seekor RM59.90 · Separuh RM35.90\n🍲 Sup Ayam Asli PERCUMA sempena pembukaan\n📍 TB655, Jalan James Power, 91000 Tawau\n📞 WhatsApp: 010-364 9388\n\nSiapa dah tak sabar tunggu ESOK? Komen \"ESOK\" 👇\n\n(Animasi dibuat dengan bantuan AI)\n\n#AyamTong #Tawau #MakanTawau #TawauFood #SabahFood"
+}

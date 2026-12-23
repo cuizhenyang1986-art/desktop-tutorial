@@ -1,0 +1,103 @@
+{
+ "title": "Anak mak ada kekasih?!",
+ "hook": [
+  "ANAK MAK",
+  "ADA KEKASIH?!"
+ ],
+ "scenes": [
+  {
+   "shot": "father_zoom",
+   "voice": "father",
+   "text": "Sayang, saya rasa anak kita dah jatuh cinta."
+  },
+  {
+   "shot": "mother",
+   "voice": "mother",
+   "text": "Apa? Dengan siapa?",
+   "shout": true
+  },
+  {
+   "shot": "son",
+   "voice": "son",
+   "text": "Dia wangi sangat, mak. Hati saya terus cair."
+  },
+  {
+   "shot": "mother_zoom",
+   "voice": "mother",
+   "text": "Cuba cakap betul-betul. Dia tinggal kat mana?"
+  },
+  {
+   "shot": "son_zoom",
+   "voice": "son",
+   "text": "Jalan James Power. Dalam tong."
+  },
+  {
+   "shot": "two_father",
+   "voice": "father",
+   "text": "Dalam tong? Kesiannya dia!"
+  },
+  {
+   "shot": "worker"
+  },
+  {
+   "shot": "father",
+   "voice": "father",
+   "text": "Laa... ayam rupanya! Ayah ingat bakal menantu!"
+  },
+  {
+   "shot": "employee",
+   "voice": "employee",
+   "text": "Kenalkan, Ayam Tong! Buka Rabu, tiga puluh Disember!",
+   "sub": "Kenalkan, Ayam Tong!\nBuka Rabu, 30 Disember!"
+  },
+  {
+   "shot": "mother_zoom",
+   "voice": "mother",
+   "text": "Tiga hari lagi? Mak nak jumpa juga!",
+   "sub": "3 hari lagi? Mak nak jumpa juga!"
+  },
+  {
+   "shot": "gma_zoom",
+   "voice": "gma",
+   "text": "Nenek setuju! Bawa dia balik!",
+   "fx": "lines"
+  },
+  {
+   "shot": "two_son",
+   "voice": "son",
+   "text": "Betul ke, Nek? Nenek tak marah?"
+  },
+  {
+   "shot": "gma_leap",
+   "voice": "gma",
+   "text": "Betul! Tapi paha dia Nenek punya!"
+  }
+ ],
+ "card": [
+  [
+   "bar",
+   "BUKA RABU, 30 DISEMBER"
+  ],
+  [
+   "white",
+   "Jam 11.30 pagi"
+  ],
+  [
+   "gold",
+   "Seekor RM59.90 | Separuh RM35.90"
+  ],
+  [
+   "red",
+   "SUP AYAM ASLI PERCUMA"
+  ],
+  [
+   "white",
+   "TB655, Jalan James Power, Tawau"
+  ],
+  [
+   "gold",
+   "WhatsApp 010-364 9388"
+  ]
+ ],
+ "caption": "Anak bujang mak dah jatuh cinta! 😍 Tapi... kenapa kekasih dia tinggal dalam tong?! 😂\n\n🔥 AYAM TONG buka Rabu, 30 Disember, jam 11.30 pagi!\n✅ Seekor RM59.90 · Separuh RM35.90\n🍲 Sup Ayam Asli PERCUMA sempena pembukaan\n📍 TB655, Jalan James Power, 91000 Tawau\n📞 WhatsApp: 010-364 9388\n\nTag kawan yang cinta pertamanya ayam 👇\n\n(Animasi dibuat dengan bantuan AI)\n\n#AyamTong #Tawau #MakanTawau #TawauFood #SabahFood"
+}
