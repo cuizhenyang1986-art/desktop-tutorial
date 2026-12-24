@@ -2,7 +2,7 @@
 - 2026-12-23 | ep1.mp4 | Apa ada 30 Disember? | Mother finds 30 Dec circled, father thinks he forgot a birthday, grandmother is waiting for Ayam Tong to open | 27 Dec 20:30
 - 2026-12-23 | ep2.mp4 | Nenek tidur pakai kasut?! | Grandma sleeps with shoes on to queue first at Ayam Tong, a week early | 23 Dec 12:00
 ## Prepared, one per day at 12:00 (add "posted" after publishing)
-- 2026-12-24 | Siapa Tong tu, abang?! | Father says "Tong" in his sleep, mother suspects another woman; grandma has been whispering it in his ear
+- 2026-12-24 | Siapa Tong tu, abang?! | Father says "Tong" in his sleep, mother suspects another woman; grandma has been whispering it in his ear | scheduled 12:00
 - 2026-12-25 | Siapa curi duit tabung?! | Money tin is empty, a note says RM59.90; grandma hid it under her pillow for chicken
 - 2026-12-26 | Nenek lari rumah?! | Grandma leaves with a bag; it holds plates and a soup bowl, she came 4 days early
 - 2026-12-27 | Anak mak ada kekasih?! | Son is in love, she lives in a barrel at Jalan James Power; it is the chicken
