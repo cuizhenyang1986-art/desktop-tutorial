@@ -1,0 +1,101 @@
+{
+ "title": "Nenek nak jual rumah?!",
+ "hook": [
+  "NENEK NAK",
+  "JUAL RUMAH?!"
+ ],
+ "scenes": [
+  {
+   "shot": "mother_zoom",
+   "voice": "mother",
+   "text": "Abang! Nenek nak jual rumah kita!",
+   "shout": true
+  },
+  {
+   "shot": "father",
+   "voice": "father",
+   "text": "Jual rumah? Habis, kita nak tidur mana?"
+  },
+  {
+   "shot": "gma_zoom",
+   "voice": "gma",
+   "text": "Kita pindah. Nenek dah jumpa tempat bagus."
+  },
+  {
+   "shot": "gma",
+   "voice": "gma",
+   "text": "Baunya, wangi sangat!"
+  },
+  {
+   "shot": "son_zoom",
+   "voice": "son",
+   "text": "Wangi? Kat mana tu?"
+  },
+  {
+   "shot": "gma_leap",
+   "voice": "gma",
+   "text": "Sebelah kedai Ayam Tong!",
+   "shout": true
+  },
+  {
+   "shot": "worker"
+  },
+  {
+   "shot": "mother",
+   "voice": "mother",
+   "text": "Nenek! Takkan sebab ayam nak pindah rumah!"
+  },
+  {
+   "shot": "employee",
+   "voice": "employee",
+   "text": "Tak payah pindah! Kami buka pagi dan petang!"
+  },
+  {
+   "shot": "two_father",
+   "voice": "father",
+   "text": "Dengar tu, mak? Rumah kita selamat!"
+  },
+  {
+   "shot": "gma_zoom",
+   "voice": "gma",
+   "text": "Yalah. Nenek tak jual rumah."
+  },
+  {
+   "shot": "father_zoom",
+   "voice": "father",
+   "text": "Fuh, lega! Eh, mana kereta saya?"
+  },
+  {
+   "shot": "gma",
+   "voice": "gma",
+   "text": "Kereta... Nenek dah iklankan pagi tadi!"
+  }
+ ],
+ "card": [
+  [
+   "bar",
+   "KAMI DAH BUKA!"
+  ],
+  [
+   "white",
+   "11.00 pagi-1.30 ptg | 4.00-7.30 ptg"
+  ],
+  [
+   "gold",
+   "Seekor RM59.90 | Separuh RM35.90"
+  ],
+  [
+   "red",
+   "DIBAKAR DALAM TONG ARANG"
+  ],
+  [
+   "white",
+   "TB655, Jalan James Power, Tawau"
+  ],
+  [
+   "gold",
+   "WhatsApp 010-364 9388"
+  ]
+ ],
+ "caption": "Nenek nak jual rumah dan pindah ke tempat yang \"wangi sangat\" 🏠 Mana tempatnya? Tengok sampai habis 😂\n\n🔥 Tak payah pindah, singgah je AYAM TONG!\n⏰ 11.00 pagi–1.30 ptg · 4.00–7.30 ptg\n✅ Seekor RM59.90 · Separuh RM35.90\n📍 TB655, Jalan James Power, 91000 Tawau\n📞 WhatsApp: 010-364 9388\n\nKalau boleh pindah sebelah satu kedai makan, korang pilih kedai apa? Komen 👇\n\n(Animasi dibuat dengan bantuan AI)\n\n#AyamTong #Tawau #MakanTawau #TawauFood #SabahFood"
+}

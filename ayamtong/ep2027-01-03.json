@@ -1,0 +1,101 @@
+{
+ "title": "Kenapa mak tak marah?!",
+ "hook": [
+  "KENAPA MAK",
+  "TAK MARAH?!"
+ ],
+ "scenes": [
+  {
+   "shot": "son",
+   "voice": "son",
+   "text": "Ayah, saya pecahkan pasu mak. Tapi mak tak marah!"
+  },
+  {
+   "shot": "father_zoom",
+   "voice": "father",
+   "text": "Tak marah? Bahaya ni. Bahaya sangat!"
+  },
+  {
+   "shot": "mother",
+   "voice": "mother",
+   "text": "Tak apa, sayang. Pasu boleh beli lain."
+  },
+  {
+   "shot": "two_father",
+   "voice": "father",
+   "text": "Sayang, saya terlupa hari jadi awak!"
+  },
+  {
+   "shot": "mother_zoom",
+   "voice": "mother",
+   "text": "Tak apa, abang. Saya maafkan."
+  },
+  {
+   "shot": "son_zoom",
+   "voice": "son",
+   "text": "Muka garang, tapi suara lembut. Seram!",
+   "fx": "lines"
+  },
+  {
+   "shot": "gma_zoom",
+   "voice": "gma",
+   "text": "Tunggu! Bau apa kat baju kamu tu?"
+  },
+  {
+   "shot": "gma",
+   "voice": "gma",
+   "text": "Ini bau ayam! Bau arang!"
+  },
+  {
+   "shot": "worker"
+  },
+  {
+   "shot": "father",
+   "voice": "father",
+   "text": "Awak makan Ayam Tong sorang-sorang?"
+  },
+  {
+   "shot": "mother",
+   "voice": "mother",
+   "text": "Err... seekor je."
+  },
+  {
+   "shot": "employee",
+   "voice": "employee",
+   "text": "Lain kali ajak keluarga! Kami buka pagi dan petang!"
+  },
+  {
+   "shot": "gma_leap",
+   "voice": "gma",
+   "text": "Sekarang Nenek pula yang marah!",
+   "shout": true
+  }
+ ],
+ "card": [
+  [
+   "bar",
+   "KAMI DAH BUKA!"
+  ],
+  [
+   "white",
+   "11.00 pagi-1.30 ptg | 4.00-7.30 ptg"
+  ],
+  [
+   "gold",
+   "Seekor RM59.90 | Separuh RM35.90"
+  ],
+  [
+   "red",
+   "DIBAKAR DALAM TONG ARANG"
+  ],
+  [
+   "white",
+   "TB655, Jalan James Power, Tawau"
+  ],
+  [
+   "gold",
+   "WhatsApp 010-364 9388"
+  ]
+ ],
+ "caption": "Pasu pecah, hari jadi terlupa... tapi Mak cakap lembut je 😨 Ini lagi menakutkan daripada Mak marah! 😂\n\n🔥 Rahsia mood baik Mak: AYAM TONG, dibakar dalam tong arang!\n⏰ 11.00 pagi–1.30 ptg · 4.00–7.30 ptg\n✅ Seekor RM59.90 · Separuh RM35.90\n📍 TB655, Jalan James Power, 91000 Tawau\n📞 WhatsApp: 010-364 9388\n\nSiapa dalam family korang yang suka makan senyap-senyap? Tag dia 👇\n\n(Animasi dibuat dengan bantuan AI)\n\n#AyamTong #Tawau #MakanTawau #TawauFood #SabahFood"
+}

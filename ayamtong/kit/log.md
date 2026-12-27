@@ -9,3 +9,7 @@
 - 2026-12-28 | Rumah kita berhantu?! | "Tong tong" at midnight; grandma practises with a barrel but has no chicken
 - 2026-12-29 | Jam semua rosak?! | Grandma moved all clocks so tomorrow comes faster, then runs off with the calendar
 - 2026-12-30 | Semua orang sakit hari ini?! | All fake sickness to go to the opening; the boss is already in the queue
+- 2026-12-31 | Ayah nak berpisah?! | Father wants to "separate" in the new year, from his diet, not his wife; grandma split from diet 40 years ago
+- 2027-01-01 | Nenek tak makan setahun?! | Grandma has not eaten "since last year"; her last meal was 11.55 last night
+- 2027-01-02 | Nenek nak jual rumah?! | Grandma wants to sell the house and move next to Ayam Tong; she drops it, but has already advertised the car
+- 2027-01-03 | Kenapa mak tak marah?! | Mother forgives everything in a soft voice; grandma smells charcoal, she ate a whole chicken alone
