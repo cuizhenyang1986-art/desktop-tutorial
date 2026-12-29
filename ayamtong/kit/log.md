@@ -6,8 +6,8 @@
 - 2026-12-25 | Siapa curi duit tabung?! | Money tin is empty, a note says RM59.90; grandma hid it under her pillow for chicken | posted 12:00
 - 2026-12-26 | Nenek lari rumah?! | Grandma leaves with a bag; it holds plates and a soup bowl, she came 4 days early | posted 12:00
 - 2026-12-27 | Anak mak ada kekasih?! | Son is in love, she lives in a barrel at Jalan James Power; it is the chicken | posted 12:00
-- 2026-12-28 | Rumah kita berhantu?! | "Tong tong" at midnight; grandma practises with a barrel but has no chicken | scheduled 12:00
-- 2026-12-29 | Jam semua rosak?! | Grandma moved all clocks so tomorrow comes faster, then runs off with the calendar
+- 2026-12-28 | Rumah kita berhantu?! | "Tong tong" at midnight; grandma practises with a barrel but has no chicken | posted 12:00
+- 2026-12-29 | Jam semua rosak?! | Grandma moved all clocks so tomorrow comes faster, then runs off with the calendar | scheduled 12:00
 - 2026-12-30 | Semua orang sakit hari ini?! | All fake sickness to go to the opening; the boss is already in the queue
 - 2026-12-31 | Ayah nak berpisah?! | Father wants to "separate" in the new year, from his diet, not his wife; grandma split from diet 40 years ago
 - 2027-01-01 | Nenek tak makan setahun?! | Grandma has not eaten "since last year"; her last meal was 11.55 last night
