@@ -1,0 +1,98 @@
+{
+ "title": "Ayah nak berpisah?!",
+ "hook": [
+  "AYAH NAK",
+  "BERPISAH?!"
+ ],
+ "scenes": [
+  {
+   "shot": "two_father",
+   "voice": "father",
+   "text": "Sayang, tahun baru ni saya nak berpisah."
+  },
+  {
+   "shot": "mother",
+   "voice": "mother",
+   "text": "Apa? Berpisah?",
+   "shout": true
+  },
+  {
+   "shot": "son",
+   "voice": "son",
+   "text": "Ayah! Jangan buat mak macam ni!"
+  },
+  {
+   "shot": "father_zoom",
+   "voice": "father",
+   "text": "Saya dah tak tahan. Tiap hari saya terseksa."
+  },
+  {
+   "shot": "mother_zoom",
+   "voice": "mother",
+   "text": "Apa salah saya, abang? Cakap!"
+  },
+  {
+   "shot": "father",
+   "voice": "father",
+   "text": "Eh, bukan awak! Saya nak berpisah dengan diet!"
+  },
+  {
+   "shot": "gma_zoom",
+   "voice": "gma",
+   "text": "Diet? Nenek dah berpisah dengan dia empat puluh tahun!",
+   "sub": "Diet? Nenek dah berpisah\ndengan dia 40 tahun!"
+  },
+  {
+   "shot": "worker"
+  },
+  {
+   "shot": "employee",
+   "voice": "employee",
+   "text": "Ayam Tong dah buka! Datang sebelas pagi, atau empat petang!",
+   "sub": "Ayam Tong dah buka!\n11.00 pagi atau 4.00 petang!"
+  },
+  {
+   "shot": "two_son",
+   "voice": "son",
+   "text": "Jadi, siapa yang ajar ayah diet?"
+  },
+  {
+   "shot": "mother_zoom",
+   "voice": "mother",
+   "text": "Saya. Tapi hari ni saya pun nak berpisah!"
+  },
+  {
+   "shot": "gma_leap",
+   "voice": "gma",
+   "text": "Cepat! Raikan perpisahan ni dengan ayam!",
+   "shout": true
+  }
+ ],
+ "card": [
+  [
+   "bar",
+   "KAMI DAH BUKA!"
+  ],
+  [
+   "white",
+   "11.00 pagi-1.30 ptg | 4.00-7.30 ptg"
+  ],
+  [
+   "gold",
+   "Seekor RM59.90 | Separuh RM35.90"
+  ],
+  [
+   "red",
+   "DIBAKAR DALAM TONG ARANG"
+  ],
+  [
+   "white",
+   "TB655, Jalan James Power, Tawau"
+  ],
+  [
+   "gold",
+   "WhatsApp 010-364 9388"
+  ]
+ ],
+ "caption": "Baru je masuk tahun baru, Ayah tiba-tiba cakap nak berpisah 💔 Mak terkejut... tapi berpisah dengan SIAPA? 😂\n\n🔥 AYAM TONG dah buka! Ayam dibakar dalam tong arang.\n⏰ 11.00 pagi–1.30 ptg · 4.00–7.30 ptg\n✅ Seekor RM59.90 · Separuh RM35.90\n📍 TB655, Jalan James Power, 91000 Tawau\n📞 WhatsApp: 010-364 9388\n\nTahun baru ni, korang nak \"berpisah\" dengan apa? Komen 👇\n\n(Animasi dibuat dengan bantuan AI)\n\n#AyamTong #Tawau #MakanTawau #TawauFood #SabahFood"
+}
