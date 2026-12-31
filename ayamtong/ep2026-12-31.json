@@ -34,13 +34,13 @@
   {
    "shot": "two_son",
    "voice": "son",
-   "text": "Hari ni Ayam Tong buka, mak."
+   "text": "Hari ni Ayam Tong buka percubaan, mak."
   },
   {
    "shot": "employee",
    "voice": "employee",
-   "text": "Hari ini kami dibuka! Sup ayam asli percuma!",
-   "sub": "Hari ini kami dibuka!\nSup Ayam Asli PERCUMA!"
+   "text": "Hari ini buka percubaan! Kami dah mula terima tempahan!",
+   "sub": "Hari ini buka PERCUBAAN!\nTempahan dah dibuka!"
   },
   {
    "shot": "worker"
@@ -75,28 +75,28 @@
  "card": [
   [
    "bar",
-   "BUKA HARI INI!"
+   "BUKA PERCUBAAN HARI INI"
+  ],
+  [
+   "red",
+   "TERIMA TEMPAHAN MULAI HARI INI"
+  ],
+  [
+   "gold",
+   "WhatsApp 010-364 9388"
   ],
   [
    "white",
-   "11.30 pagi-1.30 ptg | 4.00-7.30 ptg"
+   "HANYA AYAM SEGAR"
   ],
   [
    "gold",
    "Seekor RM59.90 | Separuh RM35.90"
   ],
   [
-   "red",
-   "SUP AYAM ASLI PERCUMA"
-  ],
-  [
    "white",
    "TB655, Jalan James Power, Tawau"
-  ],
-  [
-   "gold",
-   "WhatsApp 010-364 9388"
   ]
  ],
- "caption": "Ayah demam, abang sakit perut, Nenek pun \"sakit\"... semua serentak HARI INI 🤒 Mak dah syak sesuatu 😂\n\n🎉 AYAM TONG DIBUKA HARI INI! Khamis, 31 Disember\n⏰ 11.30 pagi–1.30 ptg · 4.00–7.30 ptg\n✅ Seekor RM59.90 · Separuh RM35.90\n🍲 Sup Ayam Asli PERCUMA sempena pembukaan\n📍 TB655, Jalan James Power, 91000 Tawau\n📞 WhatsApp: 010-364 9388\n\nSiapa yang \"demam\" hari ni? Tag dia 👇\n\n(Animasi dibuat dengan bantuan AI)\n\n#AyamTong #Tawau #MakanTawau #TawauFood #SabahFood"
+ "caption": "Ayah demam, abang sakit perut, Nenek pun \"sakit\"... semua serentak HARI INI 🤒 Mak dah syak sesuatu 😂\n\n🔥 AYAM TONG buka percubaan (soft opening) HARI INI! Khamis, 31 Disember\n📞 Kami terima TEMPAHAN mulai hari ini! Telefon / WhatsApp: 010-364 9388\n🐔 Hanya ayam segar, dibakar dalam tong arang\n✅ Seekor RM59.90 · Separuh RM35.90\n📍 TB655, Jalan James Power, 91000 Tawau\n\nSiapa yang \"demam\" hari ni? Tag dia 👇\n\n(Animasi dibuat dengan bantuan AI)\n\n#AyamTong #Tawau #MakanTawau #TawauFood #SabahFood"
 }

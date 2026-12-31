@@ -3,6 +3,8 @@ import sys,json,os,re,subprocess as sp
 # If the owner pauses the shop again, put the reason here: it is printed and episodes that say the shop is open are refused. '' = normal.
 # Opening moved from 30 Dec to Thursday 2026-12-31, 11.30 pagi (owner, 2026-12-30).
 PAUSED=''
+NOTE='''OWNER 2026-12-31 (newer than the task text): today is a TRIAL opening (buka percubaan), advance orders accepted from today on 010-364 9388, still looking for a steady fresh-chicken supplier. Never write a grand/official opening or free opening soup. The 2026-12-31 episode already says this: do not change it back.'''
+print(NOTE+'\n')
 if PAUSED:print(PAUSED+'\n')
 D=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));d,o=sys.argv[1:3];b=f'{D}/ep{d}'
 if not(os.path.exists(b+'.mp4') and os.path.exists(b+'.json')):sys.exit('MISSING '+d)
